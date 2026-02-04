@@ -34,7 +34,7 @@ Installing is as easy as 1-2-3!
 
 ## 🛠️ How It Works
 
-The script runs a simple loop that continuously invalidates the idle camera functions, preventing them from activating. It's optimized to check only once per second (since the idle camera normally takes 30 seconds to activate), keeping your server performance smooth! 
+The script runs a simple loop that continuously invalidates the idle camera functions, preventing them from activating. It's optimized to check only once per second (since the idle camera normally takes 30 seconds to activate), keeping your server performance smooth!
 
 ## 💻 Technical Details
 
